@@ -2,5 +2,5 @@
 
 paru -S --needed \
     localsend \
-    bambu-studio \
+    bambustudio-appimage \
     brave-bin \

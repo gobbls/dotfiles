@@ -12,8 +12,9 @@ set $lock           "swaylock -f -c 222222 -i $lockscreen_bg -s fill"
 titlebar_padding    4       1
 smart_borders       on
 hide_edge_borders   smart
-default_border      pixel   1
-gaps                inner   4
+default_border      pixel   3
+gaps                inner   8
+smart_gaps          on
 
 ####################################################
 ### Window opening preferences / targeted styles ###

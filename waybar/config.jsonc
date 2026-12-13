@@ -19,7 +19,7 @@
 
     "group/group-audio": {
         "orientation": "horizontal",
-        "modules": ["pulseaudio#output", "custom/separator", "pulseaudio#input"]
+        "modules": ["pulseaudio#output-name", "custom/separator", "pulseaudio#output", "custom/separator", "pulseaudio#input"]
     },
 
     "group/group-system": {
@@ -61,6 +61,13 @@
 		"spacing": 8
 	},
 
+	"pulseaudio#output-name": {
+		"tooltip": false,
+		"on-click": "pavucontrol --tab=3",
+        "format": "{desc}",
+        "max-length": 20
+	},
+
 	"pulseaudio#output": {
 		"tooltip": false,
 		"on-click": "pavucontrol --tab=1",
@@ -90,7 +97,7 @@
 	},
 
     "disk": {
-        "path": "/home",
+        "paths": ["/"],
         "unit": "GB",
         "format": "{specific_free:0.1f}GB"
     },

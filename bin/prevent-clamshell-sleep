@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+
+outputs=$(swaymsg -t get_outputs)
+active=$(jq "[.[] | select(.active == true and .name != \"eDP-1\")] | length" <<< "$outputs")
+
+if [ "$active" -eq 0 ]; then
+    systemctl suspend
+fi

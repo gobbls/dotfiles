@@ -9,6 +9,8 @@ vim.keymap.set( { "n", "x" }, "k", "v:count == 0 ? 'gk' : 'k'", { expr = true, s
 vim.keymap.set( { "n", "v", "x" }, "<leader>yy", '"+y<CR>', { desc = "Yank to system clipboard." })
 vim.keymap.set( "n", "<leader>dd", "<CMD>lua vim.diagnostic.open_float()<CR>", { desc = "Open lint diagnostics." })
 vim.keymap.set( "n", "<leader>lf", vim.lsp.buf.format, { desc = "Run LSP formatter on buffer." })
+vim.keymap.set("v", "J", ":m '>+1<CR>gv=gv", { silent = true, desc = "Move selection down" })
+vim.keymap.set("v", "K", ":m '<-2<CR>gv=gv", { silent = true, desc = "Move selection up" })
 
 vim.keymap.set("n", "<leader>cl", function()
 	local col = vim.api.nvim_get_option_value("colorcolumn", {})
@@ -38,6 +40,10 @@ vim.keymap.set("n", "gd", function()
 		end,
 	})
 end, { desc = "Go to definition: New tab if different file." })
+
+vim.keymap.set("n", "gi", function()
+    vim.lsp.buf.implementation()
+end, { desc = "Go to an implementation." })
 
 ---------------------
 -- Plugin specific --

@@ -3,7 +3,6 @@
 #udisks2 \
 
 sudo pacman -S --needed \
-    just \
     7zip \
     arduino-cli \
     arduino-language-server \
@@ -38,6 +37,8 @@ sudo pacman -S --needed \
     gvfs-mtp \
     htop \
     imagemagick \
+    jq \
+    just \
     keyd \
     lazygit \
     libnotify \
